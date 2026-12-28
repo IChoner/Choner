@@ -4,12 +4,6 @@
 
 ![安科南区校区全景](docs/campus.png)
 
-## 3.0.0 · 安科南区
-
-从南门穿过中央草坪，进入中轴主楼。前往二层西厅录入掌纹，再回到一层东厅乘梯进入校史密库。田径场的直升机在倒计时 04:00 到 02:00 之间开放。
-
-![知行礼堂室内](docs/hall.png)
-
 ## 开始游戏
 
 [下载 Windows 版和安卓版](https://github.com/IChoner/Choner/releases/latest)
